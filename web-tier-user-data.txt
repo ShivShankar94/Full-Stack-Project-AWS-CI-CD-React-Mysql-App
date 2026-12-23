@@ -10,7 +10,7 @@ sudo systemctl start nginx
 sudo systemctl enable nginx
 
 # Define variables
-APP_TIER_ALB_URL="http://internal-app-tier-internal-alb-255391147.ap-south-1.elb.amazonaws.com" # Replace with your alb endpoint
+APP_TIER_ALB_URL="http://internal-app-tier-internal-alb-255391147.ap-south-1.elb.amazonaws.com" # Replace with your alb endpoint 
 NGINX_CONF="/etc/nginx/nginx.conf"
 SERVER_NAME="atlantas.space"  # Replace with your actual domain name
 
